@@ -1,0 +1,16 @@
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cobertura de testes (Jest)
+coverage/
+
+# Variáveis de ambiente
+.env
+
+# Arquivos do editor / SO
+.vscode/
+.DS_Store
